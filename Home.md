@@ -1,1 +1,1 @@
-Welcome to the moderni-web-kehitys wiki!
+Täältä löytyy kaikki moderni-tehtävien yksityisosat ja kuvat!
